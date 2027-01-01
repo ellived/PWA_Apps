@@ -1,0 +1,95 @@
+{
+  "exportDatum": "2026-12-19T08:52:00.000Z",
+  "appData": {
+    "U8A-2026": {
+      "spelers": [
+        "Mats",
+        "Mon",
+        "Cas",
+        "Torre",
+        "Fil",
+        "James",
+        "Maxime",
+        "Gust",
+        "Luiz"
+      ],
+      "wedstrijden": [
+        { "id": "w_5", "thuis": "K.V.C. Eendr. Deftinge U8 A", "uit": "KVKG A" },
+        { "id": "w_6", "thuis": "KVKG A", "uit": "V.K. Ninove U8 C" }
+      ]
+    }
+  },
+  "savedScores": {
+    "w_5": {
+      "thuis": 4,
+      "uit": 9,
+      "goals": [
+        { "kant": "uit", "team": "KVKG A", "speler": "James", "tijd": "11:07" },
+        { "kant": "thuis", "team": "K.V.C. Eendr. Deftinge U8 A", "speler": "Tegenstander", "tijd": "11:09" },
+        { "kant": "uit", "team": "KVKG A", "speler": "Torre", "tijd": "11:14" },
+        { "kant": "uit", "team": "KVKG A", "speler": "Mats", "tijd": "11:23" },
+        { "kant": "uit", "team": "KVKG A", "speler": "Cas", "tijd": "11:26" },
+        { "kant": "thuis", "team": "K.V.C. Eendr. Deftinge U8 A", "speler": "Tegenstander", "tijd": "11:30" },
+        { "kant": "uit", "team": "KVKG A", "speler": "Cas", "tijd": "11:33" },
+        { "kant": "uit", "team": "KVKG A", "speler": "Mats", "tijd": "11:42" },
+        { "kant": "thuis", "team": "K.V.C. Eendr. Deftinge U8 A", "speler": "Tegenstander", "tijd": "11:44" },
+        { "kant": "uit", "team": "KVKG A", "speler": "Torre", "tijd": "11:47" },
+        { "kant": "uit", "team": "KVKG A", "speler": "Cas", "tijd": "11:52" },
+        { "kant": "uit", "team": "KVKG A", "speler": "James", "tijd": "12:03" },
+        { "kant": "thuis", "team": "K.V.C. Eendr. Deftinge U8 A", "speler": "Tegenstander", "tijd": "12:05" }
+      ]
+    },
+    "w_6": {
+      "thuis": 44,
+      "uit": 2,
+      "goals": [
+        { "kant": "thuis", "team": "KVKG A", "speler": "James", "tijd": "12:20" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "12:21" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "12:22" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "James", "tijd": "12:23" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Torre", "tijd": "12:23" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Torre", "tijd": "12:24" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "12:25" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "James", "tijd": "12:26" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "James", "tijd": "12:27" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "James", "tijd": "12:29" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Gust", "tijd": "12:33" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "12:34" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Maxime", "tijd": "12:35" },
+        { "kant": "uit", "team": "V.K. Ninove U8 C", "speler": "Tegenstander", "tijd": "12:41" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Maxime", "tijd": "12:42" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Torre", "tijd": "12:43" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Maxime", "tijd": "12:43" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Maxime", "tijd": "12:44" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Maxime", "tijd": "12:46" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "James", "tijd": "12:47" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Mon", "tijd": "12:47" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Mon", "tijd": "12:48" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "12:52" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Maxime", "tijd": "12:52" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "12:54" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Maxime", "tijd": "12:55" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "13:00" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "James", "tijd": "13:02" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "13:03" },
+        { "kant": "uit", "team": "V.K. Ninove U8 C", "speler": "Tegenstander", "tijd": "13:04" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "13:05" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "13:07" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Mats", "tijd": "13:09" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Torre", "tijd": "13:11" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Mon", "tijd": "13:19" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "13:21" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Torre", "tijd": "13:21" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Torre", "tijd": "13:22" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Mon", "tijd": "13:22" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Mon", "tijd": "13:22" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Mon", "tijd": "13:23" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "13:27" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "13:29" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Gust", "tijd": "13:31" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Cas", "tijd": "13:34" },
+        { "kant": "thuis", "team": "KVKG A", "speler": "Gust", "tijd": "13:34" }
+      ]
+    }
+  }
+}

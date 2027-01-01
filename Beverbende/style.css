@@ -1,0 +1,252 @@
+:root {
+  --bg: #1c1917;
+  --card: #292524;
+  --card-light: #44403c;
+  --text: #fafaf9;
+  --muted: #a8a29e;
+  --primary: #d97706;
+  --primary-hover: #b45309;
+  --accent: #10b981;
+  --danger: #ef4444;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+header h1 {
+  font-size: 1.3rem;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.round-badge {
+  background: rgba(217, 119, 6, 0.2);
+  color: #fbbf24;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  border: 1px solid rgba(217, 119, 6, 0.4);
+}
+
+.view { display: none; }
+.view.active { display: block; }
+
+.card {
+  background-color: var(--card);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--card-light);
+}
+
+.card h3 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-header h3 { margin: 0; }
+
+.hint {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: -6px 0 12px 0;
+}
+
+label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+input[type="text"], input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--card-light);
+  background-color: var(--bg);
+  color: var(--text);
+  font-size: 1rem;
+  outline: none;
+}
+
+.inline-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.mt-12 { margin-top: 12px; }
+.w-100 { width: 100%; }
+
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: white;
+}
+
+button:active { transform: scale(0.97); }
+.btn-primary { background-color: var(--primary); }
+
+.btn-danger-outline {
+  background: transparent;
+  color: var(--danger);
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background-color: var(--bg);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.leader-row {
+  border: 1px solid var(--accent);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.score-pill {
+  background: var(--card-light);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 800;
+}
+
+.leader-row .score-pill {
+  background: var(--accent);
+  color: #022c22;
+}
+
+/* Kaarten-kiezer per speler */
+.player-card-box {
+  background-color: var(--bg);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid var(--card-light);
+}
+
+.player-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.slots-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.card-slot {
+  background-color: var(--card);
+  border: 2px dashed var(--card-light);
+  border-radius: 8px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.card-slot.filled {
+  border-style: solid;
+  border-color: var(--primary);
+  color: var(--text);
+  background: rgba(217, 119, 6, 0.15);
+}
+
+.card-slot.active-slot {
+  border-color: #fbbf24;
+  box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.3);
+}
+
+.numpad-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.num-btn {
+  background-color: var(--card-light);
+  padding: 10px 0;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+.num-btn.zero-btn {
+  background-color: rgba(16, 185, 129, 0.25);
+  color: #34d399;
+}
+
+.num-btn.nine-btn {
+  background-color: rgba(239, 68, 68, 0.25);
+  color: #f87171;
+}
+
+.delete-btn {
+  background: transparent;
+  color: var(--muted);
+  padding: 2px 6px;
+}
+
+.history-round {
+  background: var(--bg);
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  font-size: 0.88rem;
+}
+
+.history-round strong {
+  color: #fbbf24;
+  display: block;
+  margin-bottom: 4px;
+}

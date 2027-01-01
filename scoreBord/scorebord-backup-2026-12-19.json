@@ -1,0 +1,4940 @@
+{
+  "exportDatum": "2026-12-19T09:03:18.445Z",
+  "appData": {
+    "U8A-2026": {
+      "spelers": [
+        "Mats",
+        "Mon",
+        "Cas",
+        "Torre",
+        "Fil",
+        "James",
+        "Maxime",
+        "Gust",
+        "Luiz",
+        "Iyad"
+      ],
+      "wedstrijden": [
+        {
+          "id": "w_1",
+          "thuis": "KVKG A",
+          "uit": "F.C. Galmaarden U8 A"
+        },
+        {
+          "id": "w_2",
+          "thuis": "V.K. Nederhasselt U8 A",
+          "uit": "KVKG A"
+        },
+        {
+          "id": "w_3",
+          "thuis": "KVKG A",
+          "uit": "Sparta Moerbeke-Geraardsbergen U8"
+        },
+        {
+          "id": "w_4",
+          "thuis": "Olsa Brakel U8 C",
+          "uit": "KVKG A"
+        },
+        {
+          "id": "w_5",
+          "thuis": "K.V.C. Eendr. Deftinge U8 A",
+          "uit": "KVKG A"
+        },
+        {
+          "id": "w_6",
+          "thuis": "KVKG A",
+          "uit": "V.K. Ninove U8 C"
+        },
+        {
+          "id": "w_7",
+          "thuis": "F.C. Herne U8 B",
+          "uit": "KVKG A"
+        },
+        {
+          "id": "w_8",
+          "thuis": "KVKG A",
+          "uit": "K.V.C. Eendr. Deftinge U8 A"
+        },
+        {
+          "id": "w_13",
+          "thuis": "F.C. Galmaarden U8 A",
+          "uit": "KVKG A"
+        },
+        {
+          "id": "w_15",
+          "thuis": "KVKG A",
+          "uit": "V.K. Nederhasselt U8 A"
+        },
+        {
+          "id": "w_16",
+          "thuis": "Sparta Moerbeke-Geraardsbergen U8",
+          "uit": "KVKG A"
+        },
+        {
+          "id": "w_19",
+          "thuis": "V.K. Ninove U8 C",
+          "uit": "KVKG A"
+        },
+        {
+          "id": "w_20",
+          "thuis": "KVKG A",
+          "uit": "F.C. Herne U8 B"
+        },
+        {
+          "id": "w_21",
+          "thuis": "KVKG B",
+          "uit": "Herne A"
+        }
+      ]
+    },
+    "U8B-2026": {
+      "spelers": [],
+      "wedstrijden": [
+        {
+          "id": "w_9",
+          "thuis": "KVKG B U8",
+          "uit": "V.K. Nederhasselt U8 B"
+        },
+        {
+          "id": "w_11",
+          "thuis": "Sk Oetingen A",
+          "uit": "KVKG B U8"
+        },
+        {
+          "id": "w_17",
+          "thuis": "KVKG B U8",
+          "uit": "Wambeek Ternat"
+        }
+      ]
+    },
+    "U8B -2026": {
+      "spelers": [
+        "Iyad",
+        "Alexander",
+        "Andreas",
+        "Hannes",
+        "Cas",
+        "James",
+        "Mon"
+      ],
+      "wedstrijden": [
+        {
+          "id": "w_10",
+          "thuis": "U8B-2026-KVKG B U8",
+          "uit": "V.K. Nederhasselt U8 B"
+        },
+        {
+          "id": "w_12",
+          "thuis": "U8B-2026-Sk Oetingen A",
+          "uit": "KVKG B U8"
+        },
+        {
+          "id": "w_18",
+          "thuis": "U8B-2026-KVKG B U8",
+          "uit": "Wambeek Ternat"
+        }
+      ]
+    },
+    "U8 -2026": {
+      "spelers": [],
+      "wedstrijden": [
+        {
+          "id": "w_14",
+          "thuis": "U8-2026-KVKG A U9",
+          "uit": "KVKG A U8"
+        }
+      ]
+    },
+    "U9Tor-2026": {
+      "spelers": [
+        "Torre",
+        "Hannes",
+        "Saif"
+      ],
+      "wedstrijden": [
+        {
+          "id": "w_22",
+          "thuis": "KVKG A",
+          "uit": "Huizingen Geel"
+        },
+        {
+          "id": "w_24",
+          "thuis": "KVKG A",
+          "uit": "Lembeek"
+        }
+      ]
+    },
+    "U9Tor -2026": {
+      "spelers": [
+        "Maxime",
+        "Gust"
+      ],
+      "wedstrijden": [
+        {
+          "id": "w_23",
+          "thuis": "U9Tor-2026-KVKG A",
+          "uit": "Lembeek"
+        }
+      ]
+    },
+    "U9A-2026": {
+      "spelers": [
+        "Torre",
+        "Geerts Gust",
+        "Luiz",
+        "Andreas",
+        "Maxime",
+        "James Boghmans",
+        "Gust Dewandeleer",
+        "Mats",
+        "Majd"
+      ],
+      "wedstrijden": [
+        {
+          "id": "w_25",
+          "thuis": "F.C. Doggen Erembodegem U9",
+          "uit": "kVKG A"
+        },
+        {
+          "id": "w_26",
+          "thuis": "kVKG A",
+          "uit": "Eendracht Hekelgem U9 A"
+        },
+        {
+          "id": "w_27",
+          "thuis": "V.K. Ninove U9 C",
+          "uit": "kVKG A"
+        },
+        {
+          "id": "w_28",
+          "thuis": "KVKG A",
+          "uit": "V.K. Borchtlombeek U9 A"
+        },
+        {
+          "id": "w_29",
+          "thuis": "Kfc Wambeek Ternat U9 C",
+          "uit": "kVKG A"
+        },
+        {
+          "id": "w_30",
+          "thuis": "Sk Vlezenbeek U9",
+          "uit": "kVKG A"
+        },
+        {
+          "id": "w_31",
+          "thuis": "KVKG A",
+          "uit": "F.C. Doggen Erembodegem U9"
+        },
+        {
+          "id": "w_32",
+          "thuis": "Eendracht Hekelgem U9 A",
+          "uit": "KVKG A"
+        },
+        {
+          "id": "w_33",
+          "thuis": "kVKG A",
+          "uit": "V.K. Ninove U9 C"
+        },
+        {
+          "id": "w_34",
+          "thuis": "V.K. Borchtlombeek U9 A",
+          "uit": "kVKG A"
+        },
+        {
+          "id": "w_35",
+          "thuis": "kVKG A",
+          "uit": "Kfc Wambeek Ternat U9 C"
+        },
+        {
+          "id": "w_36",
+          "thuis": "kVKG A",
+          "uit": "Sk Vlezenbeek U9"
+        },
+        {
+          "id": "w_37",
+          "thuis": "K.V. Zuun U9 A",
+          "uit": "kVKG A"
+        }
+      ]
+    },
+    "U9_vriend-2026": {
+      "spelers": [
+        "Torre",
+        "Mon",
+        "James De Boitselier",
+        "Majd",
+        "Luiz"
+      ],
+      "wedstrijden": [
+        {
+          "id": "w_38",
+          "thuis": "KVKG A",
+          "uit": "SK pepingen-halle a"
+        },
+        {
+          "id": "w_39",
+          "thuis": "KVKG A",
+          "uit": "SK pepingen-halle b"
+        }
+      ]
+    }
+  },
+  "savedScores": {
+    "w_1": {
+      "thuis": 13,
+      "uit": 8,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "12:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:23"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:26"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:31"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:33"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:39"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:49"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:53"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:56"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:06"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:10"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:10"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:14"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:19"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:22"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:29"
+        }
+      ]
+    },
+    "w_2": {
+      "thuis": 16,
+      "uit": 7,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:32"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:33"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:35"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:36"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:36"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:38"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:39"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:48"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:55"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:57"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:58"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "14:06"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "14:09"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "14:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "14:12"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "14:25"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "14:25"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "14:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "14:32"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "14:33"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "14:35"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "14:37"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "14:38"
+        }
+      ]
+    },
+    "w_3": {
+      "thuis": 21,
+      "uit": 4,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:26"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:33"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:34"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:40"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:49"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:51"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:56"
+        },
+        {
+          "kant": "uit",
+          "team": "Sparta Moerbeke-Geraardsbergen U8",
+          "speler": "Tegenstander",
+          "tijd": "12:58"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:01"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:03"
+        },
+        {
+          "kant": "uit",
+          "team": "Sparta Moerbeke-Geraardsbergen U8",
+          "speler": "Tegenstander",
+          "tijd": "13:04"
+        },
+        {
+          "kant": "uit",
+          "team": "Sparta Moerbeke-Geraardsbergen U8",
+          "speler": "Tegenstander",
+          "tijd": "13:08"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "13:19"
+        },
+        {
+          "kant": "uit",
+          "team": "Sparta Moerbeke-Geraardsbergen U8",
+          "speler": "Tegenstander",
+          "tijd": "13:23"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:26"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:28"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:28"
+        }
+      ]
+    },
+    "w_4": {
+      "thuis": 8,
+      "uit": 21,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:27"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "09:31"
+        },
+        {
+          "kant": "thuis",
+          "team": "Olsa Brakel U8 C",
+          "speler": "Tegenstander",
+          "tijd": "09:37"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "09:38"
+        },
+        {
+          "kant": "thuis",
+          "team": "Olsa Brakel U8 C",
+          "speler": "Tegenstander",
+          "tijd": "09:42"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:49"
+        },
+        {
+          "kant": "thuis",
+          "team": "Olsa Brakel U8 C",
+          "speler": "Tegenstander",
+          "tijd": "09:49"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:53"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "09:54"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:55"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:55"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:00"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:02"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:04"
+        },
+        {
+          "kant": "thuis",
+          "team": "Olsa Brakel U8 C",
+          "speler": "Tegenstander",
+          "tijd": "10:08"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:08"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:09"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:11"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:11"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "Olsa Brakel U8 C",
+          "speler": "Tegenstander",
+          "tijd": "10:12"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Luiz",
+          "tijd": "10:12"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "Olsa Brakel U8 C",
+          "speler": "Tegenstander",
+          "tijd": "10:22"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "10:25"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "10:25"
+        },
+        {
+          "kant": "thuis",
+          "team": "Olsa Brakel U8 C",
+          "speler": "Tegenstander",
+          "tijd": "10:28"
+        },
+        {
+          "kant": "thuis",
+          "team": "Olsa Brakel U8 C",
+          "speler": "Tegenstander",
+          "tijd": "10:29"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "10:31"
+        }
+      ]
+    },
+    "w_5": {
+      "thuis": 4,
+      "uit": 9,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "11:07"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "11:09"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:14"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "11:23"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:26"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "11:30"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:33"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "11:42"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "11:44"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:47"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:52"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:03"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:05"
+        }
+      ]
+    },
+    "w_6": {
+      "thuis": 44,
+      "uit": 2,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:20"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:23"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:23"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:25"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:26"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:27"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "12:33"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:34"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:35"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U8 C",
+          "speler": "Tegenstander",
+          "tijd": "12:41"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:42"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:44"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:46"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:47"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:47"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:48"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:54"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:55"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:00"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "13:02"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:03"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U8 C",
+          "speler": "Tegenstander",
+          "tijd": "13:04"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:05"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "13:09"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:19"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:23"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:27"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "13:31"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:34"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "13:34"
+        }
+      ]
+    },
+    "w_7": {
+      "thuis": 9,
+      "uit": 13,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:10"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "09:10"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "09:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "09:15"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "09:17"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "09:18"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "09:21"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "09:24"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "09:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "09:27"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "09:36"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:40"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "09:45"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "09:51"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "09:51"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "09:56"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "10:00"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:00"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "10:02"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "10:07"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "10:08"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "10:12"
+        }
+      ]
+    },
+    "w_8": {
+      "thuis": 16,
+      "uit": 7,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:26"
+        },
+        {
+          "kant": "uit",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:30"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:31"
+        },
+        {
+          "kant": "uit",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:36"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:37"
+        },
+        {
+          "kant": "uit",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:41"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "uit",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:49"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:49"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:50"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:00"
+        },
+        {
+          "kant": "uit",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:03"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:04"
+        },
+        {
+          "kant": "uit",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:06"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:09"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "13:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:17"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:20"
+        },
+        {
+          "kant": "uit",
+          "team": "K.V.C. Eendr. Deftinge U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "13:27"
+        }
+      ]
+    },
+    "w_9": {
+      "thuis": 0,
+      "uit": 10,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "14:02"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "14:06"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "14:10"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "14:11"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "14:13"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "14:18"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "14:41"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "14:46"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "15:04"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 B",
+          "speler": "Tegenstander",
+          "tijd": "15:07"
+        }
+      ]
+    },
+    "w_10": {
+      "thuis": 0,
+      "uit": 7,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Iyad",
+          "tijd": "14:15"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Iyad",
+          "tijd": "14:22"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Alexander",
+          "tijd": "14:29"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Andreas",
+          "tijd": "14:33"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Andreas",
+          "tijd": "14:47"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Tegenstander",
+          "tijd": "14:49"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Iyad",
+          "tijd": "15:02"
+        }
+      ]
+    },
+    "w_11": {
+      "thuis": 16,
+      "uit": 0,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "09:41"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "09:53"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "09:56"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:01"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:17"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:17"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:20"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:28"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "10:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "06:55"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Oetingen A",
+          "speler": "Tegenstander",
+          "tijd": "06:56"
+        }
+      ]
+    },
+    "w_12": {
+      "thuis": 0,
+      "uit": 9,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Alexander",
+          "tijd": "09:46"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Iyad",
+          "tijd": "09:59"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Hannes",
+          "tijd": "10:03"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Tegenstander",
+          "tijd": "10:03"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Alexander",
+          "tijd": "10:15"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Alexander",
+          "tijd": "06:55"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Hannes",
+          "tijd": "06:55"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Hannes",
+          "tijd": "06:56"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Iyad",
+          "tijd": "06:56"
+        }
+      ]
+    },
+    "w_13": {
+      "thuis": 2,
+      "uit": 24,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:02"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:04"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:05"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:07"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:08"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:09"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "12:10"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:10"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:12"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:13"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:14"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "12:15"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:27"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "12:29"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:31"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:31"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "12:45"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Galmaarden U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:50"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:57"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:59"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:02"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:03"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "13:04"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:04"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:06"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:07"
+        }
+      ]
+    },
+    "w_14": {
+      "thuis": 0,
+      "uit": 12,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:08"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U8",
+          "speler": "Tegenstander",
+          "tijd": "18:11"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:11"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:12"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:15"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:22"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:22"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U8",
+          "speler": "Tegenstander",
+          "tijd": "18:31"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:36"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:39"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U9",
+          "speler": "Tegenstander",
+          "tijd": "18:43"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A U8",
+          "speler": "Tegenstander",
+          "tijd": "18:46"
+        }
+      ]
+    },
+    "w_15": {
+      "thuis": 12,
+      "uit": 11,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:28"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:31"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:32"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:36"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "12:45"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:48"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "12:50"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "07:02"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "07:02"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "13:10"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "13:12"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "13:13"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:15"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "13:25"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:25"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:26"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Nederhasselt U8 A",
+          "speler": "Tegenstander",
+          "tijd": "13:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "13:30"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:31"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:36"
+        }
+      ]
+    },
+    "w_16": {
+      "thuis": 3,
+      "uit": 13,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "09:58"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:02"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sparta Moerbeke-Geraardsbergen U8",
+          "speler": "Tegenstander",
+          "tijd": "10:04"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "10:05"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:09"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:10"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sparta Moerbeke-Geraardsbergen U8",
+          "speler": "Tegenstander",
+          "tijd": "10:15"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:22"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:24"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "10:36"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sparta Moerbeke-Geraardsbergen U8",
+          "speler": "Tegenstander",
+          "tijd": "10:37"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "10:46"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "10:51"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "10:54"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "11:04"
+        }
+      ]
+    },
+    "w_17": {
+      "thuis": 0,
+      "uit": 5,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "Wambeek Ternat",
+          "speler": "Tegenstander",
+          "tijd": "14:04"
+        },
+        {
+          "kant": "uit",
+          "team": "Wambeek Ternat",
+          "speler": "Tegenstander",
+          "tijd": "14:16"
+        },
+        {
+          "kant": "uit",
+          "team": "Wambeek Ternat",
+          "speler": "Tegenstander",
+          "tijd": "14:38"
+        },
+        {
+          "kant": "uit",
+          "team": "Wambeek Ternat",
+          "speler": "Tegenstander",
+          "tijd": "14:43"
+        },
+        {
+          "kant": "uit",
+          "team": "Wambeek Ternat",
+          "speler": "Tegenstander",
+          "tijd": "14:48"
+        }
+      ]
+    },
+    "w_18": {
+      "thuis": 0,
+      "uit": 9,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Cas",
+          "tijd": "14:06"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Cas",
+          "tijd": "14:11"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "James",
+          "tijd": "14:19"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Mon",
+          "tijd": "14:36"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "James",
+          "tijd": "14:37"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Hannes",
+          "tijd": "14:37"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Hannes",
+          "tijd": "14:39"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "Hannes",
+          "tijd": "14:41"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG B U8",
+          "speler": "James",
+          "tijd": "14:46"
+        }
+      ]
+    },
+    "w_19": {
+      "thuis": 1,
+      "uit": 39,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:32"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:33"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:34"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "10:35"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:36"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:37"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "10:44"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "10:49"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "10:50"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:52"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "10:53"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:54"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "10:54"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "10:55"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:58"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:59"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "10:59"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "11:04"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "11:11"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "11:12"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:13"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "11:14"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:14"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:15"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "11:15"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:16"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "11:16"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:16"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:19"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:21"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "11:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U8 C",
+          "speler": "Tegenstander",
+          "tijd": "11:26"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:26"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:28"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "11:32"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "11:34"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "11:36"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "11:37"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:39"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:40"
+        }
+      ]
+    },
+    "w_20": {
+      "thuis": 10,
+      "uit": 12,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "12:24"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "12:26"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "12:27"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:29"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "12:33"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Fil",
+          "tijd": "12:40"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Cas",
+          "tijd": "12:47"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:50"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:51"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "12:56"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "12:57"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "13:00"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "13:06"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "13:16"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James",
+          "tijd": "13:18"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Herne U8 B",
+          "speler": "Tegenstander",
+          "tijd": "13:25"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "13:26"
+        }
+      ]
+    },
+    "w_21": {
+      "thuis": 11,
+      "uit": 15,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:02"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Iyad",
+          "tijd": "14:05"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Iyad",
+          "tijd": "14:05"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:09"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:10"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Torre",
+          "tijd": "14:12"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Torre",
+          "tijd": "14:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Gust",
+          "tijd": "14:16"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Torre",
+          "tijd": "14:16"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:19"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:19"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:28"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Cas",
+          "tijd": "14:31"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Cas",
+          "tijd": "14:32"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Luiz",
+          "tijd": "14:45"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Gust",
+          "tijd": "14:47"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:55"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:56"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "14:59"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "15:04"
+        },
+        {
+          "kant": "uit",
+          "team": "Herne A",
+          "speler": "Tegenstander",
+          "tijd": "15:04"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG B",
+          "speler": "Cas",
+          "tijd": "15:08"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Luiz",
+          "tijd": "14:33"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "14:39"
+        }
+      ]
+    },
+    "w_22": {
+      "thuis": 5,
+      "uit": 2,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "Huizingen Geel",
+          "speler": "Tegenstander",
+          "tijd": "15:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "15:14"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "15:15"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "15:17"
+        },
+        {
+          "kant": "uit",
+          "team": "Huizingen Geel",
+          "speler": "Tegenstander",
+          "tijd": "15:18"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Hannes",
+          "tijd": "15:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Saif",
+          "tijd": "15:25"
+        }
+      ]
+    },
+    "w_23": {
+      "thuis": 0,
+      "uit": 2,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "15:51"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Gust",
+          "tijd": "15:53"
+        }
+      ]
+    },
+    "w_24": {
+      "thuis": 0,
+      "uit": 7,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "Lembeek",
+          "speler": "Tegenstander",
+          "tijd": "15:53"
+        },
+        {
+          "kant": "uit",
+          "team": "Lembeek",
+          "speler": "Tegenstander",
+          "tijd": "15:57"
+        },
+        {
+          "kant": "uit",
+          "team": "Lembeek",
+          "speler": "Tegenstander",
+          "tijd": "15:58"
+        },
+        {
+          "kant": "uit",
+          "team": "Lembeek",
+          "speler": "Tegenstander",
+          "tijd": "15:59"
+        },
+        {
+          "kant": "uit",
+          "team": "lembeek",
+          "speler": "Tegenstander",
+          "tijd": "16:01"
+        },
+        {
+          "kant": "uit",
+          "team": "Lembeek",
+          "speler": "Tegenstander",
+          "tijd": "16:08"
+        },
+        {
+          "kant": "uit",
+          "team": "Lembeek",
+          "speler": "Tegenstander",
+          "tijd": "19:39"
+        }
+      ]
+    },
+    "w_25": {
+      "thuis": 6,
+      "uit": 13,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "09:35"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "09:42"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "09:58"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "09:59"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:00"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:01"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "10:01"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "10:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "10:13"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "10:17"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "10:19"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "10:21"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "10:28"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "10:29"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Andreas",
+          "tijd": "10:31"
+        },
+        {
+          "kant": "thuis",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "10:33"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Andreas",
+          "tijd": "10:36"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "10:39"
+        }
+      ]
+    },
+    "w_26": {
+      "thuis": 5,
+      "uit": 15,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:22"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:24"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:26"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:41"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:41"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "12:45"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:50"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:58"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:00"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:05"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:06"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:11"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "13:16"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:19"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "13:21"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:22"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:27"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:28"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:29"
+        },
+        {
+          "kant": "uit",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:29"
+        }
+      ]
+    },
+    "w_27": {
+      "thuis": 8,
+      "uit": 13,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "10:36"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "10:39"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:40"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "10:41"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "James Boghmans",
+          "tijd": "10:51"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "10:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "10:52"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "10:54"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "11:02"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "11:03"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Andreas",
+          "tijd": "11:09"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "11:12"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "11:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "11:24"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "11:26"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "11:26"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "11:27"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "11:28"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "11:30"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "11:33"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "11:39"
+        }
+      ]
+    },
+    "w_28": {
+      "thuis": 11,
+      "uit": 6,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "03:12"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "03:12"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "03:12"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "03:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "03:13"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "03:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "03:13"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "03:14"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "03:14"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Luiz",
+          "tijd": "03:15"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "03:15"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "03:15"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "03:15"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James Boghmans",
+          "tijd": "03:16"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "03:16"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "03:17"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Luiz",
+          "tijd": "03:17"
+        }
+      ]
+    },
+    "w_29": {
+      "thuis": 4,
+      "uit": 11,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "16:33"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "16:38"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "16:44"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "16:45"
+        },
+        {
+          "kant": "thuis",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "16:50"
+        },
+        {
+          "kant": "thuis",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "16:53"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "16:57"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Gust Dewandeleer",
+          "tijd": "17:08"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Gust Dewandeleer",
+          "tijd": "17:12"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "17:26"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "17:27"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "17:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "17:29"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Mats",
+          "tijd": "17:37"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Mats",
+          "tijd": "17:40"
+        }
+      ]
+    },
+    "w_30": {
+      "thuis": 11,
+      "uit": 11,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:01"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:01"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "09:03"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "09:05"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:08"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "09:09"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:11"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "09:12"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "James Boghmans",
+          "tijd": "09:12"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:20"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:31"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "09:39"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:41"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:42"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "09:47"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "James Boghmans",
+          "tijd": "09:54"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "09:55"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "09:58"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:01"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Gust Dewandeleer",
+          "tijd": "10:04"
+        },
+        {
+          "kant": "thuis",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "10:06"
+        }
+      ]
+    },
+    "w_31": {
+      "thuis": 23,
+      "uit": 3,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Gust Dewandeleer",
+          "tijd": "12:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:25"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:26"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "12:28"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:32"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "12:35"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "12:37"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "12:44"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:53"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:54"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Majd",
+          "tijd": "12:57"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "12:58"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James Boghmans",
+          "tijd": "13:00"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "13:01"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James Boghmans",
+          "tijd": "13:04"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Majd",
+          "tijd": "13:05"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "13:09"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Majd",
+          "tijd": "13:23"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "13:26"
+        },
+        {
+          "kant": "uit",
+          "team": "F.C. Doggen Erembodegem U9",
+          "speler": "Tegenstander",
+          "tijd": "13:28"
+        }
+      ]
+    },
+    "w_32": {
+      "thuis": 12,
+      "uit": 4,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "11:34"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "11:40"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Maxime",
+          "tijd": "11:41"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "11:44"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Mats",
+          "tijd": "11:49"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "11:54"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:01"
+        },
+        {
+          "kant": "uit",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "12:03"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:13"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:18"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:21"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:31"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:34"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:34"
+        },
+        {
+          "kant": "thuis",
+          "team": "Eendracht Hekelgem U9 A",
+          "speler": "Tegenstander",
+          "tijd": "12:41"
+        }
+      ]
+    },
+    "w_33": {
+      "thuis": 17,
+      "uit": 8,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "12:25"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "12:25"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "12:27"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "12:32"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "12:34"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "12:35"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "12:42"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "12:44"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "12:48"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "12:48"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "12:49"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:51"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:54"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:56"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "12:56"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:57"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "13:05"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "13:06"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "13:13"
+        },
+        {
+          "kant": "uit",
+          "team": "V.K. Ninove U9 C",
+          "speler": "Tegenstander",
+          "tijd": "13:14"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:17"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "13:26"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "James Boghmans",
+          "tijd": "13:37"
+        }
+      ]
+    },
+    "w_34": {
+      "thuis": 4,
+      "uit": 16,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "13:21"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "13:21"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:22"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:33"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:38"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "James Boghmans",
+          "tijd": "13:40"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:42"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:48"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "13:57"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "13:58"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "14:01"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "14:01"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "14:03"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "14:05"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "14:09"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "14:15"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "14:16"
+        },
+        {
+          "kant": "thuis",
+          "team": "V.K. Borchtlombeek U9 A",
+          "speler": "Tegenstander",
+          "tijd": "14:25"
+        }
+      ]
+    },
+    "w_35": {
+      "thuis": 18,
+      "uit": 7,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "12:20"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "12:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:40"
+        },
+        {
+          "kant": "uit",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "12:40"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Mats",
+          "tijd": "12:43"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "12:44"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:45"
+        },
+        {
+          "kant": "uit",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "12:47"
+        },
+        {
+          "kant": "uit",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Luiz",
+          "tijd": "13:04"
+        },
+        {
+          "kant": "uit",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "13:05"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Mats",
+          "tijd": "13:06"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "13:08"
+        },
+        {
+          "kant": "uit",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "13:09"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:10"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Mats",
+          "tijd": "13:11"
+        },
+        {
+          "kant": "uit",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "13:17"
+        },
+        {
+          "kant": "uit",
+          "team": "Kfc Wambeek Ternat U9 C",
+          "speler": "Tegenstander",
+          "tijd": "13:17"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "13:23"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:25"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "13:25"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "13:26"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "13:27"
+        }
+      ]
+    },
+    "w_36": {
+      "thuis": 15,
+      "uit": 6,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "12:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "12:23"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:27"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "James Boghmans",
+          "tijd": "12:34"
+        },
+        {
+          "kant": "uit",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "12:34"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "12:47"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:50"
+        },
+        {
+          "kant": "uit",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "12:51"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "uit",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "12:52"
+        },
+        {
+          "kant": "uit",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "13:05"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "13:06"
+        },
+        {
+          "kant": "uit",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "13:07"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:20"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Mats",
+          "tijd": "13:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "13:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Majd",
+          "tijd": "13:26"
+        },
+        {
+          "kant": "thuis",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "13:27"
+        },
+        {
+          "kant": "uit",
+          "team": "Sk Vlezenbeek U9",
+          "speler": "Tegenstander",
+          "tijd": "13:28"
+        }
+      ]
+    },
+    "w_37": {
+      "thuis": 13,
+      "uit": 14,
+      "goals": [
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:03"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Mats",
+          "tijd": "10:04"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:06"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:07"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:07"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:10"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:13"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:16"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "10:19"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:21"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "10:23"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:29"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:30"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "10:38"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "10:39"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Geerts Gust",
+          "tijd": "10:43"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Mats",
+          "tijd": "10:44"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:45"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:46"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:48"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:49"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:55"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Maxime",
+          "tijd": "10:57"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:59"
+        },
+        {
+          "kant": "thuis",
+          "team": "K.V. Zuun U9 A",
+          "speler": "Tegenstander",
+          "tijd": "10:59"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "11:00"
+        },
+        {
+          "kant": "uit",
+          "team": "kVKG A",
+          "speler": "Torre",
+          "tijd": "11:06"
+        }
+      ]
+    },
+    "w_38": {
+      "thuis": 5,
+      "uit": 9,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:32"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:32"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:33"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:34"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:44"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:49"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:51"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:52"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Mon",
+          "tijd": "09:54"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:54"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle a",
+          "speler": "Tegenstander",
+          "tijd": "09:55"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:57"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Torre",
+          "tijd": "09:59"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James De Boitselier",
+          "tijd": "10:03"
+        }
+      ]
+    },
+    "w_39": {
+      "thuis": 4,
+      "uit": 6,
+      "goals": [
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle b",
+          "speler": "Tegenstander",
+          "tijd": "10:10"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Majd",
+          "tijd": "10:13"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle b",
+          "speler": "Tegenstander",
+          "tijd": "10:13"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle b",
+          "speler": "Tegenstander",
+          "tijd": "10:18"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James De Boitselier",
+          "tijd": "10:20"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle b",
+          "speler": "Tegenstander",
+          "tijd": "10:21"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle b",
+          "speler": "Tegenstander",
+          "tijd": "10:22"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "Luiz",
+          "tijd": "10:24"
+        },
+        {
+          "kant": "thuis",
+          "team": "KVKG A",
+          "speler": "James De Boitselier",
+          "tijd": "10:25"
+        },
+        {
+          "kant": "uit",
+          "team": "SK pepingen-halle b",
+          "speler": "Tegenstander",
+          "tijd": "10:25"
+        }
+      ]
+    }
+  }
+}

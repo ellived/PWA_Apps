@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scorebord PWA</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav-3">
+    <button class="nav-btn active" id="tabScorebord" onclick="switchTab('scorebord')">⚽ Scorebord</button>
+    <button class="nav-btn" id="tabTopscores" onclick="switchTab('topscores')">🏆 Topscores</button>
+    <button class="nav-btn" id="tabBeheer" onclick="switchTab('beheer')">⚙️ Beheer</button>
+  </nav>
+
+  <!-- VIEW 1: SCOREBORD -->
+  <div id="viewScorebord" class="view active">
+    <div class="controls">
+      <div>
+        <label for="lichtingSelect">Lichting</label>
+        <select id="lichtingSelect"></select>
+      </div>
+      <div>
+        <label for="wedstrijdSelect">Wedstrijd</label>
+        <select id="wedstrijdSelect"></select>
+      </div>
+    </div>
+
+    <div class="scoreboard-card">
+      <div class="teams-row">
+        <div class="team-name" id="teamThuis">Thuis</div>
+        <div class="score-box"><span id="scoreThuis">0</span> - <span id="scoreUit">0</span></div>
+        <div class="team-name" id="teamUit">Uit</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <label for="spelerSelect">Doelpuntenmaker</label>
+      <select id="spelerSelect"></select>
+
+      <div class="btn-row">
+        <button class="btn-home" onclick="addGoal('thuis')">+ Goal Thuis</button>
+        <button class="btn-away" onclick="addGoal('uit')">+ Goal Uit</button>
+      </div>
+    </div>
+
+    <!-- Topscores van deze wedstrijd -->
+    <div class="card">
+      <h3>🏅 Topscores deze wedstrijd</h3>
+      <ul id="matchTopscorersList"></ul>
+    </div>
+
+    <div class="card">
+      <div class="goals-header">
+        <h3>Wedstrijdverloop</h3>
+        <button class="btn-reset" onclick="resetMatch()">Reset</button>
+      </div>
+      <ul id="goalsList"></ul>
+    </div>
+  </div>
+
+  <!-- VIEW 2: TOPSCORES PER LICHTING -->
+  <div id="viewTopscores" class="view">
+    <div class="card">
+      <h3>🏆 Klassement per lichting</h3>
+      <label for="topscoresLichtingSelect">Selecteer lichting</label>
+      <select id="topscoresLichtingSelect" class="mb-12"></select>
+      <ul id="lichtingTopscorersList"></ul>
+    </div>
+  </div>
+
+  <!-- VIEW 3: BEHEER -->
+  <div id="viewBeheer" class="view">
+    <div class="card">
+      <h3>🏆 Lichting beheren</h3>
+      <label for="newLichtingInput">Nieuwe lichting (bijv. U15)</label>
+      <div class="inline-form">
+        <input type="text" id="newLichtingInput" placeholder="Naam lichting...">
+        <button class="btn-home" onclick="addLichting()">+</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="goals-header">
+        <h3>⚙️ Instellingen per lichting</h3>
+        <button class="btn-reset" onclick="deleteLichting()">Verwijder lichting</button>
+      </div>
+      <label for="beheerLichtingSelect">Selecteer lichting</label>
+      <select id="beheerLichtingSelect" class="mb-12"></select>
+
+      <h4 class="sub-title">Wedstrijd toevoegen:</h4>
+      <div class="match-form">
+        <input type="text" id="newHomeTeam" placeholder="Thuisploeg">
+        <input type="text" id="newAwayTeam" placeholder="Uitploeg">
+        <button class="btn-home" onclick="addMatch()">Wedstrijd opslaan</button>
+      </div>
+      <ul id="beheerMatchesList" class="mt-8"></ul>
+
+      <h4 class="sub-title">Doelpuntenmaker toevoegen:</h4>
+      <div class="inline-form">
+        <input type="text" id="newPlayerInput" placeholder="Naam speler...">
+        <button class="btn-home" onclick="addPlayer()">+</button>
+      </div>
+      <ul id="beheerPlayersList" class="mt-8"></ul>
+    </div>
+
+    <div class="card">
+      <h3>💾 Backup & Herstel (JSON)</h3>
+      <button class="btn-away w-100 mb-12" onclick="exportBackup()">⬇️ Download volledige backup</button>
+
+      <label for="jsonFileInput">Backup of wedstrijdenbestand inladen</label>
+      <input type="file" id="jsonFileInput" accept=".json">
+      <div id="importStatus" class="status-msg"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
