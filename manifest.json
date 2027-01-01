@@ -1,0 +1,15 @@
+{
+  "name": "Beverbende Scorebord",
+  "short_name": "Beverbende",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1c1917",
+  "theme_color": "#d97706",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
